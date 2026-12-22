@@ -1,0 +1,30 @@
+<svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B4332" />
+      <stop offset="100%" stop-color="#2D6A4F" />
+    </linearGradient>
+    <linearGradient id="pulse" x1="11" y1="20.5" x2="29" y2="20.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#95D5B2" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#D8F3DC" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="11" fill="url(#bg)" />
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="10.25" stroke="#52B788" stroke-opacity="0.3" stroke-width="1.5" />
+  <path
+    d="M20 30.2C20 30.2 9.5 23.8 9.5 16.2C9.5 12.7 12.2 10 15.6 10C17.6 10 19.2 11 20 12.4C20.8 11 22.4 10 24.4 10C27.8 10 30.5 12.7 30.5 16.2C30.5 23.8 20 30.2 20 30.2Z"
+    fill="#D8F3DC"
+    fill-opacity="0.16"
+    stroke="#D8F3DC"
+    stroke-width="1.8"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M11.5 20.5H15.2L17.3 16L19.8 24.8L22.2 17.8L24.1 20.5H28.5"
+    stroke="url(#pulse)"
+    stroke-width="2.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
